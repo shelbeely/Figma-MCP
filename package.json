@@ -1,0 +1,33 @@
+{
+  "name": "figma-mcp-server",
+  "version": "1.0.0",
+  "description": "Figma MCP server for extracting assets as SVGs with PAT authentication and rate limiting",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "figma-mcp-server": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node build/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "figma",
+    "mcp",
+    "model-context-protocol",
+    "svg",
+    "assets"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3"
+  }
+}
