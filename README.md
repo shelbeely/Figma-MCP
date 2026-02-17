@@ -38,6 +38,21 @@ Or create a `.env` file (not recommended for production):
 FIGMA_ACCESS_TOKEN=your-personal-access-token-here
 ```
 
+### Test Your Setup
+
+After setting the token, test the connection:
+
+```bash
+node test.js <your-file-key>
+```
+
+Example:
+```bash
+FIGMA_ACCESS_TOKEN="your-token" node test.js ABC123XYZ
+```
+
+This will verify that your token works and show basic file information.
+
 ## Usage
 
 ### Running the Server
